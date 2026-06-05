@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br"> <!-- idioma -->
+    <head>
+        <meta charset="UTF-8"> <!--acentos aparecer corretamente-->
+        <title>Consultor de IPs</title> <!-- texto para aba do navegador -->
+        <style>
+            body {
+                display: flex; /*ativa o flexbox*/
+                flex-direction: column; /* coloca um item abaixo do outro */
+                align-items: center; /* centralizar horizontalmente */
+                justify-content: center; /* centraliza verticalmente */
+                height: 100vh; /* faz o body ocupar toda altura da tela */
+                font-family: sans-serif; 
+                background-color: #121212; /* cor fundo */
+                color: rgb(255, 255, 255); /* cor letra */
+            }
+            h1 {
+                color: rgb(100, 255, 10); /* Apenas o Título ficará verde */
+            }
+
+            input, button, #resultado {
+                margin: 10px; /* espaço entre os itens */
+                padding: 8px;
+            }
+            
+            button {
+            background-color: #07df07; 
+            color: rgb(0, 0, 0);
+            border: none;
+            border-radius: 2px; /* Deixa a borda do botão arredondada */
+            cursor:pointer ;    /* Muda o mouse para "mãozinha" ao passar em cima */
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1> Consultor de IPs</h1> <!--titulo da pag-->
+        <input type="text" id="ipInput" placeholder="Digite o IP aqui"> <!--campo para digitar-->
+        <button id="btnConsultar"> Consultar </button> <!--botao de ação-->
+
+        <button id="btnlimpar"> Limpar </button> <!--botao de ação-->
+
+        <div id="resultado"></div> <!--caixa onde o js vai mostrar o resultado-->
+        <script src="script.js"></script> <!--linha que conecta o html com o script.js-->
+    </body>
+</html>
